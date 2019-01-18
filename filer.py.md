@@ -1,5 +1,3 @@
-# Filer
-
 ## Overview 
 The filer class is the devices file management class. This class is in charge of handling all file manipulation and creation done by the device.
 
