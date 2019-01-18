@@ -121,3 +121,23 @@ from filer import filer
 
 filer.findSP('setpoints.csv',2) #Find plants setpoint from the known day index
 ```
+
+## duplicateFile
+The duplicateFile function is used to duplicate any file on the machine. This function is useful for keeping network packet size small.
+
+### Requirements
+Input:
+* fileName (string)
+* newName(string)
+
+Output:
+* result (boolean)
+
+### Example
+```python
+from filer import filer
+
+filer.duplicateFile('maualSetpoint.csv','autoSetpoint.csv']) #duplicate csv file
+filer.duplicateFile('errorLog-2010.txt','log-2010.txt']) #duplicate txt file
+filer.duplicateFile('kush.png','kush-2019']) #duplicate image file
+```
