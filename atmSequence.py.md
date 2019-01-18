@@ -31,8 +31,8 @@ carbonSP = 20
 tempatureSP = 30
 mainLight = 75
 potLight1 = 50
-potLight1 = 50
-potLight1 = 50
+potLight2 = 50
+potLight3 = 50
 elecSP = 30
 ser = network.openSerial()
 atmosphere().atmMain(humiditySP,carbonSP,tempatureSP,mainLight,potLight1,potLight2,potLight3,elecSP,ser)
